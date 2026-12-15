@@ -1,0 +1,20 @@
+{
+  "name": "gradium",
+  "package": "gradium",
+  "version": "1.0.0",
+  "title": "مكتبة gradium للغة APL",
+  "description": "مكتبة gradium للغة APL. كلمات عربية للغة APL تلف حزمة gradium.",
+  "entry": "gradium_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gradium"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gradium"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gradium"
+}
